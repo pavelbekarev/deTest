@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "webpack serve --mode production --env API_URL=api/v1 --config webpack.config.mjs",
+    "start": "webpack serve --mode development --env API_URL=api/v1 --config webpack.config.mjs",
     "lint": "stylelint ./src/**/*.scss && eslint ./src",
     "format": "npx prettier --write ./src",
     "build": "webpack --mode production --config webpack.config.mjs"
@@ -22,10 +22,14 @@
     "@babel/plugin-syntax-import-attributes": "^7.27.1",
     "@babel/preset-env": "^7.28.3",
     "@babel/preset-typescript": "^7.27.1",
+    "axios": "^1.12.0",
     "babel-loader": "^10.0.0",
     "copy-webpack-plugin": "^13.0.1",
     "css-loader": "^7.1.2",
     "css-minimizer-webpack-plugin": "^7.0.2",
+    "favicons-webpack-plugin": "^6.0.1",
+    "file-loader": "^6.2.0",
+    "filemanager-webpack-plugin": "^9.0.1",
     "html-webpack-plugin": "^5.6.4",
     "mini-css-extract-plugin": "^2.9.4",
     "path": "^0.12.7",

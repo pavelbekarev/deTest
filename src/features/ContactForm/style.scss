@@ -1,0 +1,70 @@
+.contactForm {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 4rem;
+  width: 50rem;
+  margin: 0 auto;
+  margin-top: 2rem;
+  max-height: 100%;
+  padding: 7rem;
+  border-radius: 1.25rem;
+  background-color: #fff;
+  overflow-y: auto;
+
+  &__field {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  &__label {
+    font-size: 2rem;
+    font-family: "Gilroy-Regular";
+    color: rgba(31, 63, 104, 0.8);
+  }
+
+  &__input {
+    font-size: 2rem;
+    font-family: "Gilroy-Regular";
+    padding: 2.875rem 2rem;
+    border: 1px solid var(--colorAzul);
+    border-radius: 1.25rem;
+    outline: none;
+    transition: all 0.3s ease;
+
+    &:focus {
+      -webkit-box-shadow: 0px 6px 21px 10px rgba(100, 181, 246, 0.2);
+      -moz-box-shadow: 0px 6px 21px 10px rgba(100, 181, 246, 0.2);
+      box-shadow: 0px 6px 21px 10px rgba(100, 181, 246, 0.2);
+    }
+  }
+
+  &__submitBtn {
+    margin-top: 8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-family: "Gilroy-Semibold";
+  }
+}
+
+@media (max-width: 560px) {
+  .contactForm {
+    width: 70%;
+
+    &__submitBtn {
+      padding: 2.875rem 10rem;
+    }
+  }
+}
+
+@media (max-width: 400px) {
+  .contactForm {
+    width: auto;
+    margin: 2rem 1rem;
+  }
+}

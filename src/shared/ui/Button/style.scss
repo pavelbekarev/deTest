@@ -1,0 +1,22 @@
+.button {
+  padding: 2rem 6rem;
+  background-color: var(--colorBlueGray);
+  color: #fff;
+  font-size: 2rem;
+  text-transform: capitalize;
+  text-decoration: none;
+  border-radius: 1.25rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: var(--colorAzul);
+  }
+
+  @media (max-width: 380px) {
+    margin: 0 auto;
+  }
+
+  &--hero {
+    margin-bottom: 25rem;
+  }
+}

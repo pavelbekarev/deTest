@@ -9,3 +9,114 @@ body {
   box-sizing: border-box;
   background-color: #fff;
 }
+
+.container {
+  max-width: 120rem;
+  width: 100%;
+  margin: 0 auto;
+  // background-color: rgba(255, 192, 203, 0.4);
+}
+
+.logo {
+  width: 6rem;
+  height: 6rem;
+}
+
+.burger {
+  width: 5rem;
+  height: 5rem;
+}
+
+.subtitle {
+  width: 50%;
+  font-size: 2rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.main {
+  &__hero {
+    min-height: 72vh;
+    background: rgb(255, 255, 255);
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 1) 82%,
+      rgba(152, 195, 232, 0.4) 100%,
+      rgba(152, 195, 232, 0.4) 100%
+    );
+
+    @media (max-width: 520px) {
+      min-height: 83vh;
+    }
+  }
+
+  &__works {
+    margin: 0 auto;
+    margin-top: 22.5rem;
+    padding-bottom: 2rem;
+    min-height: 170vh;
+  }
+
+  &__clients {
+    margin-top: 26.5rem;
+
+    @media (max-width: 725px) {
+      margin-top: 0;
+    }
+  }
+}
+
+.footer {
+  background-color: var(--colorBlueGray);
+}
+
+.modalInstance {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 11;
+  width: 100%;
+  background-color: #535353b3;
+  transition: opacity 0.5s ease;
+  height: 100%;
+  overflow: auto;
+}
+
+.modal-active {
+  height: 100%;
+  overflow: hidden;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: rotate(90deg);
+  }
+}
+
+@keyframes appearAnim {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.error-message {
+  position: absolute;
+  bottom: -30%;
+  color: red;
+  font-size: 1.75rem;
+  transition: all 0.3s ease;
+  animation: appearAnim 0.3s forwards;
+
+  @media (max-width: 400px) {
+    font-size: 1.5rem;
+  }
+}

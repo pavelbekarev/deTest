@@ -1,0 +1,19 @@
+.title {
+  z-index: 1;
+  font-size: 4.5rem;
+  max-width: 44.75rem;
+  color: var(--colorLapisLazuli);
+  font-family: "Gilroy-Semibold";
+
+  &--footer {
+    min-width: 90px;
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 4rem;
+  }
+
+  &--contactForm {
+    font-size: 2.5rem;
+    color: var(--colorYaleBlue);
+  }
+}

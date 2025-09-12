@@ -1,0 +1,65 @@
+.card {
+  --cardTitleColor: var(--colorYaleBlue);
+  --cardDescriptionColor: var(--colorBlueGray);
+  --cardTitleFontSize: 2.5rem;
+  --cardDescriptionFontSize: 2rem;
+  --cardImgWidth: 60%;
+  --cardImgHeight: 100%;
+  --cardWidth: 37.5rem;
+  --cardButtonWidth: 40%;
+  display: flex;
+  flex-direction: column;
+  width: var(--cardWidth);
+  padding: 6rem;
+  border-radius: 1.25rem;
+  -webkit-box-shadow: 0px 6px 21px 10px rgba(100, 181, 246, 0.2);
+  -moz-box-shadow: 0px 6px 21px 10px rgba(100, 181, 246, 0.2);
+  box-shadow: 0px 6px 21px 10px rgba(100, 181, 246, 0.2);
+
+  &__title {
+    font-size: var(--cardTitleFontSize);
+    color: var(--cardTitleColor);
+    font-family: "Gilroy-Semibold";
+    margin-bottom: 2rem;
+  }
+
+  &__subtitle {
+    font-size: var(--cardDescriptionFontSize);
+    font-family: "Gilroy-Regular";
+  }
+
+  &__img {
+    width: var(--cardImgWidth);
+    height: var(--cardImgHeight);
+    margin: 0 auto;
+    margin-bottom: 7rem;
+
+    &:first {
+      margin-top: -20rem;
+    }
+  }
+
+  &__btn {
+    display: flex;
+    max-width: 50%;
+    gap: 3rem;
+    font-size: 1.75rem;
+    text-decoration: none;
+    color: var(--cardDescriptionColor);
+    margin-top: 5rem;
+    font-family: "Gilroy-Semibold";
+    transition: all 0.3s ease;
+
+    @media (max-width: 840px) {
+      max-width: 55%;
+    }
+
+    &:hover {
+      color: var(--colorAzul);
+    }
+  }
+
+  @media (max-width: 840px) {
+    --cardWidth: 30rem;
+  }
+}

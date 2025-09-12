@@ -1,0 +1,150 @@
+.footer {
+  &__container {
+    width: 93%;
+    background-color: var(--colorLapisLazuli);
+    min-height: 100vh;
+    border-radius: 0 30rem 0 0;
+    padding-top: 11.25rem;
+    // TODO: убрать
+    padding-bottom: 5rem;
+
+    @media (max-width: 950px) {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+
+    @media (max-width: 550px) {
+      width: 70%;
+    }
+  }
+
+  &__content {
+    // background-color: rgba(255, 192, 203, 0.4);
+    max-width: 107.5rem;
+    width: 100%;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__horizontalLine {
+    position: relative;
+    left: -32%;
+    bottom: 0;
+    width: 130%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.4);
+    margin: 20rem 0;
+
+    @media (max-width: 950px) {
+      margin: 10rem 0;
+    }
+  }
+
+  &__top {
+    display: flex;
+    flex-direction: row;
+    max-width: 860px;
+
+    @media (max-width: 650px) {
+      flex-direction: column;
+      gap: 10rem;
+    }
+  }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+  }
+
+  &__right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__bottom {
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+
+    @media (max-width: 650px) {
+      flex-wrap: wrap;
+    }
+  }
+
+  &__contactInfo {
+    display: flex;
+    gap: 2rem;
+    width: 60%;
+  }
+
+  &__column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    list-style: none;
+
+    li {
+      width: 100%;
+    }
+
+    &:first-child {
+      gap: 3rem;
+      width: 45%;
+
+      @media (max-width: 550px) {
+        width: auto;
+      }
+    }
+
+    @media (max-width: 550px) {
+      padding: 0;
+    }
+  }
+
+  &__btn {
+    white-space: nowrap;
+    padding: 2rem 9rem;
+  }
+
+  &__title {
+    color: #fff;
+    margin: 0;
+
+    @media (max-width: 485px) {
+      font-size: 3rem;
+      width: 25rem;
+    }
+  }
+
+  &__text {
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    transition: all 0.3s ease;
+
+    &--fullWidth {
+      width: auto;
+    }
+
+    &:hover {
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    @media (max-width: 550px) {
+      width: auto;
+    }
+  }
+
+  &__logoText {
+    color: #fff;
+  }
+}
+
+.copyright {
+  margin-top: 8rem;
+  color: rgba(255, 255, 255, 0.4);
+}

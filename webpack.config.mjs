@@ -16,7 +16,7 @@ const publicDir = path.resolve(__dirname, "./public");
 const appDir = path.resolve(__dirname, "./src/app");
 const pagesDir = path.resolve(__dirname, "./src/pages");
 
-const folders = [ "fonts", "assets" ];
+const folders = ["fonts", "assets"];
 const copyFolders = (folders) => {
   return folders.map((folder) => {
     const fromPath = path.resolve(publicDir, `./${folder}`);
@@ -33,8 +33,7 @@ const copyFolders = (folders) => {
 };
 
 /**
- * выафыв
- * @returns 
+ *
  */
 export default async (env, { mode }) => {
   const isDev = mode === "development";
@@ -74,7 +73,7 @@ export default async (env, { mode }) => {
           use: {
             loader: "babel-loader",
             options: {
-              presets: [ "@babel/preset-env", "@babel/preset-typescript" ],
+              presets: ["@babel/preset-env", "@babel/preset-typescript"],
             },
           },
         },
@@ -140,11 +139,11 @@ export default async (env, { mode }) => {
         "#fonts": path.resolve(__dirname, "public/fonts"),
         "#assets": path.resolve(__dirname, "public/assets"),
       },
-      extensions: [ ".js", ".ts", ".scss", ".css" ],
+      extensions: [".js", ".ts", ".scss", ".css"],
     },
     optimization: {
       minimize: !isDev,
-      minimizer: [ new CssMinimizerPlugin(), new TerserPlugin() ],
+      minimizer: [new CssMinimizerPlugin(), new TerserPlugin()],
     },
     devtool: isDev ? "source-map" : false,
   };

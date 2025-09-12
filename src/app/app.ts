@@ -1,4 +1,8 @@
+/* eslint-disable promise/catch-or-return */
+/* eslint-disable promise/always-return */
 /* eslint-disable array-bracket-spacing */
+import { ContactFormModel } from "#features/ContactForm/model/index";
+import { defaultFormFields } from "#shared/config/defaultFormFields.ts";
 import "./style.ts";
 
 function domReady() {
@@ -11,12 +15,11 @@ function domReady() {
   });
 }
 
-Promise.all([domReady()])
-  .then(() =>
-    document.addEventListener("submit", (e) => {
-      e.preventDefault();
-    })
-  )
-  .catch((error) => {
-    throw new Error(error);
+Promise.all([domReady()]).then(() => {
+  document.addEventListener("submit", (e) => {
+    e.preventDefault();
   });
+
+  // ModalManager.getInstance().open(ContactForm());
+  new ContactFormModel(defaultFormFields);
+});

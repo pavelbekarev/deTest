@@ -1,3 +1,10 @@
+import { Header } from "#shared/ui/Header";
+import { Clients } from "#widgets/Clients";
+import { Footer } from "#widgets/Footer";
+import { Hero } from "#widgets/Hero";
+import { Works } from "#widgets/Works";
+import logo from "../../public/assets/logo.svg";
+
 /**
  *
  */
@@ -10,11 +17,19 @@ const IndexPage = (): string => `
         <title>Home Page</title>
       </head>
       <body>
-        <header class="header">
-          <div class="container">
-            <h1>Burger</h1>
-          </div>
-        </header>
+        ${Header(logo)}
+        <main class="main">
+          <section class="main__hero">
+            ${Hero()}
+          </section>
+          <section class="main__works">
+            ${Works()}
+          </section>
+          <section class="main__clients">
+            ${Clients()}
+          </section>
+        </main>
+        ${Footer()}
       </body>
     </html>
 `;
